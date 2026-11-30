@@ -18,3 +18,11 @@ scripts/mnist_comparison.py
 v5_*.png
 .DS_Store
 .vscode/
+
+data/MNIST/
+data/dataset/
+data/output/
+
+data/MNIST/
+data/dataset/
+data/output/

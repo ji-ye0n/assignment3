@@ -1,0 +1,11 @@
+video,order,hip_bounce,foot_float_pct,foot_max_float_cm,below_ground_pct
+CORTIS,height_first_then_smooth,6.563501419900957,0.34965034965034963,2.1111238338847977,0.0
+CORTIS,smooth_first_then_height,7.04039589740596,0.0,0.0,0.0
+Keonho,height_first_then_smooth,3.9770581246440235,0.0,1.319884900329959,0.1953125
+Keonho,smooth_first_then_height,4.2737956509591095,0.0,0.0,0.0
+Seulgi,height_first_then_smooth,4.409615766839568,0.1635322976287817,2.512148364019683,0.0
+Seulgi,smooth_first_then_height,5.5302290501922755,0.0,0.0,0.0
+Ryujin,height_first_then_smooth,5.524340036727052,0.24549918166939444,3.4146635725857064,0.0
+Ryujin,smooth_first_then_height,6.114225986722899,0.0,0.0,0.0
+Chaeryeon,height_first_then_smooth,4.685562544198667,0.0,1.032863658898394,0.0
+Chaeryeon,smooth_first_then_height,5.188432821717147,0.0,0.0,0.0
