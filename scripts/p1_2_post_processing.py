@@ -160,6 +160,13 @@ def video_info(npz_path):
                 return float(a) / float(b), int(o[1])
             except Exception:
                 pass
+    info_path = os.path.join(os.path.dirname(npz_path), "video_info.json")
+    if os.path.exists(info_path):
+        import json, unicodedata
+        name = unicodedata.normalize("NFC", base)
+        for key, v in json.load(open(info_path, encoding="utf-8")).items():
+            if name.startswith(key):
+                return float(v["fps"]), int(v["frames"])
     print(f"  [warn] fps를 알 수 없어 30fps로 가정: {base}")
     return 30.0, None
 
