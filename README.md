@@ -1,4 +1,4 @@
-# Assignment 02 – 3D Motion Data Post-Processing
+# Assignment 03 – 3D Motion Data Post-Processing
 
 RED RED 챌린지 쇼츠 5개에서 MediaPipe 3D 키포인트를 추출하고, 제공된 높이 보정(베이스라인)에 후처리 단계를 추가해 품질을 개선했다.
 
